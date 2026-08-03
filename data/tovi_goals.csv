@@ -1,0 +1,4 @@
+goal_id,employee_id,month,period_label,goal_description,target_amount,current_amount,unit
+1,11,2026-07,,יולי 2026,100.0,98.0,%
+2,12,2026-07,,יולי 2026,70.0,73.0,%
+3,13,2026-07,,יולי 2026,60.0,50.0,%
